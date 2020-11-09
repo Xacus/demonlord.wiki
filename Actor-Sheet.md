@@ -50,7 +50,7 @@ Figure 2. Actor sheet - Combat Tab (demonlord.DemonloardActorSheet2):
 
 * Weapons - drag and drop a weapon item type or create your own. The View goes: Weapon image, Weapon name, How Many hands used, Properties, Damage, Boon/Bane, equipped, edit, delete. Description can be seen in the roll on the right, in this example "PewPew."
 
-Figure 3. Weapon Item Type, and Weapon Roll
+Figure 3. Weapon Item Type, and Weapon Roll (demonlord.DemonloardActorSheet2):
 
 ![](https://i.imgur.com/QXzhyC7.png)
 
@@ -59,10 +59,13 @@ Figure 3. Weapon Item Type, and Weapon Roll
 
 # Talents
 
-Figure 4. Talent Item Type with Weapon Roll
+Figure 4. Talent Item Type with Weapon Roll (demonlord.DemonloardActorSheet2):
 
 ![](https://i.imgur.com/LwhEkWP.png)
 
 * Talents - drag and drop a talent item type or create your own.
 The view goes:
-Where you got the talent (Talent Groupname) suggestions from those on the discord group are to name them
+* Where you got the talent (Talent Groupname) suggestions from those on the discord group are to name them as Ancestry, then Novice Path (name), Expert * Path (name), Master Path (name).
+* Talent Name - anything listed in Attributes tab makes this active by default and will affect rolls, to uncheck this for situational usage click the Circle with a dot to remove the don't and un-activate it.
+* Edit and delete buttons
+* Talent info - expand to see what attributes have been set and the description. In this example I have made the talent utilize the multiple options to turn on/off different features based up on the situation, but usually I've seen it simple enough to leave this unchecked. If this were a limited use talent then the Max number identifies the maximum number of uses while the uses denote the current number of charges expended. This looks like the ammunition usage tracker.
