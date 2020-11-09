@@ -59,9 +59,9 @@ Figure 3. Weapon Item Type, and Weapon Roll (demonlord.DemonloardActorSheet2):
 
 # Talents
 
-Figure 4. Talent Item Type with Weapon Roll (demonlord.DemonloardActorSheet2):
+Figure 4. Talent Item Type (demonlord.DemonloardActorSheet2):
 
-![](https://i.imgur.com/LwhEkWP.png)
+![](https://i.imgur.com/yJdmqzg.png)
 
 * Talents - drag and drop a talent item type or create your own.
 The view goes:
