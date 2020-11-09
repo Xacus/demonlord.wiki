@@ -50,6 +50,8 @@ Figure 2. Actor sheet - Combat Tab (demonlord.DemonloardActorSheet2):
 
 * Weapons - drag and drop a weapon item type or create your own. The View goes: Weapon image, Weapon name, How Many hands used, Properties, Damage, Boon/Bane, equipped, edit, delete. Description can be seen in the roll on the right, in this example "PewPew."
 
+Figure 3. Weapon Item Type, and Weapon Roll
+
 ![](https://i.imgur.com/DGEbSAB.png)
 
 * Armor - drag and drop a armor item type or create your own. Similar to weapons, the View goes: Armor image, Armor name, Bonuses (Defense, Agility, Fixed Defense), Properties, Strength Min, equipped, edit, delete.
