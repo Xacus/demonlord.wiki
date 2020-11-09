@@ -2,7 +2,7 @@ Actor Sheets:
 
 Figure 1. Actor sheet (demonlord.DemonloardActorSheet2):
 
-![](https://i.imgur.com/3Ehp28V.png)
+![](https://i.imgur.com/Df0t84A.png)
 
 # Main Page
 1. **Actor Name**
@@ -46,13 +46,23 @@ All other fields are more so Flavor or Narrative Fields.
 
 Figure 2. Actor sheet - Combat Tab (demonlord.DemonloardActorSheet2):
 
-![](https://i.imgur.com/UDd6xnC.png)
+![](https://i.imgur.com/hHbcLmE.png)
 
 * Weapons - drag and drop a weapon item type or create your own. The View goes: Weapon image, Weapon name, How Many hands used, Properties, Damage, Boon/Bane, equipped, edit, delete. Description can be seen in the roll on the right, in this example "PewPew."
 
 Figure 3. Weapon Item Type, and Weapon Roll
 
-![](https://i.imgur.com/DGEbSAB.png)
+![](https://i.imgur.com/QXzhyC7.png)
 
-* Armor - drag and drop a armor item type or create your own. Similar to weapons, the View goes: Armor image, Armor name, Bonuses (Defense, Agility, Fixed Defense), Properties, Strength Min, equipped, edit, delete.
-* Ammunition - drag and drop a ammunition item type or create your own. Similar to weapons, the View goes: Ammunition image, Ammunition name, Amount (Left-click to increase, Right-click to decrease), edit, delete.
+* Armor - drag and drop an armor item type or create your own. Similar to weapons, the View goes: Armor image, Armor name, Bonuses (Defense, Agility, Fixed Defense), Properties, Strength Min, equipped, edit, delete.
+* Ammunition - drag and drop an ammunition item type or create your own. Similar to weapons, the View goes: Ammunition image, Ammunition name, Amount (Left-click to increase, Right-click to decrease), edit, delete.
+
+# Talents
+
+Figure 4. Talent Item Type with Weapon Roll
+
+![](https://i.imgur.com/LwhEkWP.png)
+
+* Talents - drag and drop a talent item type or create your own.
+The view goes:
+Where you got the talent (Talent Groupname) suggestions from those on the discord group are to name them
