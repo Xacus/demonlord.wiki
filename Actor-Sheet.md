@@ -20,7 +20,7 @@ Number in circle is your value. Superscript number in the top right is your modi
 * Perception - typically directly tied to your Intellect and automatically calculated
 4. **Characteristics (based upon Ancestry and Paths given your Level)**
 The following three fields can be Left-clicked to increase the value and Right-clicked to decrease in value. Alternatively, click the edit button (square+pencil icon) and you can manually type in the value.
-* Damage --> Number here represents damage taken from none all the up the the maximum Health, 10 in this default example.
+* Damage --> Number here represents damage taken from none all the way up the the maximum Health, 10 in this default example.
 * Insanity
 * Corruption
 * Defense --> typically agility score
