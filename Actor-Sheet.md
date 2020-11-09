@@ -41,3 +41,16 @@ The following three fields can be Left-clicked to increase the value and Right-c
 * Drag and drop your Features Item Entry or create your own.
 
 All other fields are more so Flavor or Narrative Fields.
+
+# Combat Tab
+
+Figure 2. Actor sheet - Combat Tab (demonlord.DemonloardActorSheet2):
+
+![](https://i.imgur.com/UDd6xnC.png)
+
+* Weapons - drag and drop a weapon item type or create your own. The View goes: Weapon image, Weapon name, How Many hands used, Properties, Damage, Boon/Bane, equipped, edit, delete. Description can be seen in the roll on the right, in this example "PewPew."
+
+![](https://i.imgur.com/DGEbSAB.png)
+
+* Armor - drag and drop a armor item type or create your own. Similar to weapons, the View goes: Armor image, Armor name, Bonuses (Defense, Agility, Fixed Defense), Properties, Strength Min, equipped, edit, delete.
+* Ammunition - drag and drop a ammunition item type or create your own. Similar to weapons, the View goes: Ammunition image, Ammunition name, Amount (Left-click to increase, Right-click to decrease), edit, delete.
