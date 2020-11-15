@@ -11,7 +11,7 @@ Figure 1. Actor sheet (demonlord.DemonloardActorSheet2):
 * Actor Mods - these serve to track that your actor has either Modifiers, Damage Effects, and Afflictions. This also serves to denote your initiative default setting. 
 * Sheet - options to select default sheets, this walkthrough is based upon the default demonlord.DemonloardActorSheet2
 * Prototype Token - typical FoundryVTT usage, modify token image, name, link Actor Data
-3. **Attributes (determined by your Ancestry and Paths but will need to be manually updated):**
+3. **Attributes (determined by your Ancestry and Paths):**
 Number in circle is your value. Superscript number in the top right is your modifier that will be added to your rolls.
 * Strength
 * Agility
@@ -41,6 +41,12 @@ The following three fields can be Left-clicked to increase the value and Right-c
 * Drag and drop your Features Item Entry or create your own.
 
 All other fields are more so Flavor or Narrative Fields.
+
+# Adding of Ancestry from GM view
+
+
+# Adding of Ancestry from Player view
+![](https://media.giphy.com/media/BkNuEOmOSYbipxpbJW/giphy.gif)
 
 # Combat Tab
 
