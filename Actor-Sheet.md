@@ -42,12 +42,6 @@ The following three fields can be Left-clicked to increase the value and Right-c
 
 All other fields are more so Flavor or Narrative Fields.
 
-# Adding of Ancestry from GM view
-![](https://i.imgur.com/G17HBVM.gif)
-
-# Adding of Ancestry from Player view
-![](https://i.imgur.com/E6cLuZt.gif)
-
 # Combat Tab
 
 Figure 2. Actor sheet - Combat Tab (demonlord.DemonloardActorSheet2):
