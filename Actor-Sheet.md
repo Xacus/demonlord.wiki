@@ -42,10 +42,6 @@ The following three fields can be Left-clicked to increase the value and Right-c
 
 All other fields are more so Flavor or Narrative Fields.
 
-# Example of Adding Ancestry Path, GM View to Player View to Selecting and Adding a Talent
-
-![Example of Adding Ancestry Path, GM View to Player View to Selecting and Adding a Talent](https://i.imgur.com/AlzUwko.gif)
-
 # Combat Tab
 
 Figure 2. Actor sheet - Combat Tab (demonlord.DemonloardActorSheet2):
