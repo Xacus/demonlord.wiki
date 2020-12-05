@@ -8,7 +8,7 @@ Description of Talent Attribute Fields shown in Figure 1:
 * Talent groupname: On the Talent page of an actor sheet this represents the grouping name
 * Multiple Options: reminder that this has multiple options, this can be seen in Figure 2 or 3 with the check boxes allowing the player to toggle certain effects if not situationally appropriate.
 * Uses: If the talent has the limited number of uses they can be recorded in this section; Uses - is the current number of times the talent has been used. Max - Maximum number of uses for talent
-* Attack Roll: Boons/Banes, Damage and Extra Damage - Attach Roll 20+ exceeds by 5 --> behind the scenes numbers added to an attack roll if the talent is "active" i.e. passive effect
+* Attack Roll: Boons/Banes, Damage and Extra Damage - Attach Roll 20+ exceeds by 5 --> behind the scenes numbers added to an attack roll if the talent is "active" i.e. passive effect; see Figure 6 for an example.
 * Challenge Roll: Boons/Banes -- behind the scenes numbers added to an challenge roll if the talent is "active" i.e. passive effect
 * VS Roll: If talent is clicked triggers a VS roll: Attack Modifier (actor that is using talent) attribute used; Defense Modifier (target) attribute used; Boons/Banes, Damage --> behind the scenes numbers added to a VS roll
 * Healing: if checked, when talent is used/activated will populate options for "Apply Healing to target" or "Apply Half Healing to target" in the chat see Figure 4 or 5 for an example in the roll window
@@ -32,3 +32,9 @@ Figure 4. Chat Window: Talent Used (with all options checked):
 Figure 5. Chat Window: Talent Used (with Defense option removed):
 
 ![](https://i.imgur.com/rktXQtB.png)
+
+Figure 6. Talent Activated, regular weapon attack:
+
+![](https://i.imgur.com/B53Y1Xn.png)
+
+Weapon Damage: 1d6 from the club and 2d6 from the Talent. Not shown is the extra Boon the Attack roll added due to the talent.
