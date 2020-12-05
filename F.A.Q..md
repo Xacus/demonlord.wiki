@@ -6,5 +6,7 @@
 
 ![](https://i.imgur.com/pIDu2gp.png)
 
+* In order to take advantage of the "Apply Heal to Target" or "Apply Damage to Target" the GM must have the Target Token selected otherwise you will accidentally heal or deal damage to either nothing or the last Token you had selected.
+
 
 
